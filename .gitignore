@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+
+# Regenerated local undo snapshots; Git history is the shared backup.
+**/.character/backups/
+00_tools/asset-updater/backups/

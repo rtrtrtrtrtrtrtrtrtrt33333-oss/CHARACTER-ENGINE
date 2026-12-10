@@ -1,0 +1,857 @@
+[
+  {
+    "id": "Adam",
+    "name": "Adam",
+    "page": "Characters/Adam/index.html",
+    "icon": "Characters/Adam/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "20",
+    "hidden": true
+  },
+  {
+    "id": "Amelia",
+    "name": "Pierre",
+    "page": "Characters/Amelia/index.html",
+    "icon": "Characters/Amelia/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "12",
+    "hidden": true
+  },
+  {
+    "id": "Andreas",
+    "name": "Andreas",
+    "page": "Characters/Andreas/index.html",
+    "icon": "Characters/Andreas/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "17",
+    "hidden": true
+  },
+  {
+    "id": "Ant",
+    "name": "assets",
+    "page": "Characters/Ant/index.html",
+    "icon": "Characters/Ant/assets/icon.png",
+    "universe": "Unsorted",
+    "order": "8",
+    "hidden": true
+  },
+  {
+    "id": "Arthur",
+    "name": "Arthur",
+    "page": "Characters/Arthur/index.html",
+    "icon": "Characters/Arthur/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "1",
+    "hidden": true
+  },
+  {
+    "id": "Bastien",
+    "name": "Bastien Luc",
+    "page": "Characters/Bastien/index.html",
+    "icon": "Characters/Bastien/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "2",
+    "hidden": false
+  },
+  {
+    "id": "Bread",
+    "name": "assets",
+    "page": "Characters/Bread/index.html",
+    "icon": "Characters/Bread/assets/icon.png",
+    "universe": "Unsorted",
+    "order": "7",
+    "hidden": true
+  },
+  {
+    "id": "Casper",
+    "name": "Centaur",
+    "page": "Characters/Casper/index.html",
+    "icon": "Characters/Casper/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "25",
+    "hidden": true
+  },
+  {
+    "id": "Celloloid",
+    "name": "Arthur",
+    "page": "Characters/Celloloid/index.html",
+    "icon": "Characters/Celloloid/assets/icon.png",
+    "universe": "UtauLoids",
+    "order": "5",
+    "hidden": true
+  },
+  {
+    "id": "Centaur",
+    "name": "Centaur",
+    "page": "Characters/Centaur/index.html",
+    "icon": "Characters/Centaur/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "24",
+    "hidden": true
+  },
+  {
+    "id": "CHARACTER ENGINE TEST",
+    "name": "Character Engine Test",
+    "page": "Characters/CHARACTER ENGINE TEST/index.html",
+    "icon": "Characters/CHARACTER ENGINE TEST/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "",
+    "hidden": true
+  },
+  {
+    "id": "Coffee",
+    "name": "Peace|maker",
+    "page": "Characters/Coffee/index.html",
+    "icon": "Characters/Coffee/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "2",
+    "hidden": true
+  },
+  {
+    "id": "Copper Spire",
+    "name": "Copper Spire",
+    "page": "Characters/Copper Spire/index.html",
+    "icon": "Characters/Copper Spire/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "3",
+    "hidden": true
+  },
+  {
+    "id": "Creek",
+    "name": "Creek",
+    "page": "Characters/Creek/index.html",
+    "icon": "Characters/Creek/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "29",
+    "hidden": true
+  },
+  {
+    "id": "Dawn Breaker",
+    "name": "Dawn Breaker",
+    "page": "Characters/Dawn Breaker/index.html",
+    "icon": "Characters/Dawn Breaker/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "4",
+    "hidden": true
+  },
+  {
+    "id": "Drumloid",
+    "name": "Arthur",
+    "page": "Characters/Drumloid/index.html",
+    "icon": "Characters/Drumloid/assets/icon.png",
+    "universe": "UtauLoids",
+    "order": "4",
+    "hidden": true
+  },
+  {
+    "id": "Dusk",
+    "name": "The Eternal Choir",
+    "page": "Characters/Dusk/index.html",
+    "icon": "Characters/Dusk/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "20",
+    "hidden": true
+  },
+  {
+    "id": "Eighth Constellation",
+    "name": "Firstborn Sun",
+    "page": "Characters/Eighth Constellation/index.html",
+    "icon": "Characters/Eighth Constellation/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "42",
+    "hidden": true
+  },
+  {
+    "id": "Eleventh Constellation",
+    "name": "Firstborn Sun",
+    "page": "Characters/Eleventh Constellation/index.html",
+    "icon": "Characters/Eleventh Constellation/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "45",
+    "hidden": true
+  },
+  {
+    "id": "Elise",
+    "name": "Élise",
+    "page": "Characters/Elise/index.html",
+    "icon": "Characters/Elise/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "19",
+    "hidden": true
+  },
+  {
+    "id": "R-03N-AA",
+    "name": "Peace maker",
+    "page": "Characters/Everett/index.html",
+    "icon": "Characters/Everett/assets/icon.png",
+    "universe": "Hidden",
+    "order": "",
+    "hidden": true
+  },
+  {
+    "id": "Fartloid",
+    "name": "Arthur",
+    "page": "Characters/Fartloid/index.html",
+    "icon": "Characters/Fartloid/assets/icon.png",
+    "universe": "UtauLoids",
+    "order": "1",
+    "hidden": true
+  },
+  {
+    "id": "Fifth Constellation",
+    "name": "Firstborn Sun",
+    "page": "Characters/Fifth Constellation/index.html",
+    "icon": "Characters/Fifth Constellation/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "39",
+    "hidden": true
+  },
+  {
+    "id": "Firstborn Sun",
+    "name": "Firstborn Sun",
+    "page": "Characters/Firstborn Sun/index.html",
+    "icon": "Characters/Firstborn Sun/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "35",
+    "hidden": false
+  },
+  {
+    "id": "Fly Whisker",
+    "name": "The Eternal Choir",
+    "page": "Characters/Fly Whisker/index.html",
+    "icon": "Characters/Fly Whisker/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "19",
+    "hidden": true
+  },
+  {
+    "id": "Fourth Constellation",
+    "name": "Firstborn Sun",
+    "page": "Characters/Fourth Constellation/index.html",
+    "icon": "Characters/Fourth Constellation/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "38",
+    "hidden": true
+  },
+  {
+    "id": "Fraud",
+    "name": "Arthur",
+    "page": "Characters/Fraud/index.html",
+    "icon": "Characters/Fraud/assets/icon.png",
+    "universe": "Unsorted",
+    "order": "1",
+    "hidden": true
+  },
+  {
+    "id": "Frosted",
+    "name": "The Eternal Choir",
+    "page": "Characters/Frosted/index.html",
+    "icon": "Characters/Frosted/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "21",
+    "hidden": true
+  },
+  {
+    "id": "Goddess",
+    "name": "Arthur",
+    "page": "Characters/Goddess/index.html",
+    "icon": "Characters/Goddess/assets/icon.png",
+    "universe": "Unsorted",
+    "order": "2",
+    "hidden": true
+  },
+  {
+    "id": "Grandmaman",
+    "name": "Arthur",
+    "page": "Characters/Grandmaman/index.html",
+    "icon": "Characters/Grandmaman/assets/icon.png",
+    "universe": "Unsorted",
+    "order": "6",
+    "hidden": true
+  },
+  {
+    "id": "Griefborne",
+    "name": "Arthur",
+    "page": "Characters/Griefborne/index.html",
+    "icon": "Characters/Griefborne/assets/icon.png",
+    "universe": "Rainworld",
+    "order": "1",
+    "hidden": true
+  },
+  {
+    "id": "Guillaume",
+    "name": "Guillaume François de Rochefort",
+    "page": "Characters/Guillaume/index.html",
+    "icon": "Characters/Guillaume/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "10",
+    "hidden": true
+  },
+  {
+    "id": "Gustaf",
+    "name": "Gustaff",
+    "page": "Characters/Gustaf/index.html",
+    "icon": "Characters/Gustaf/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "23",
+    "hidden": true
+  },
+  {
+    "id": "Halcyon",
+    "name": "Thirteen",
+    "page": "Characters/Halcyon/index.html",
+    "icon": "Characters/Halcyon/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "28",
+    "hidden": true
+  },
+  {
+    "id": "Henrietta",
+    "name": "Henriette",
+    "page": "Characters/Henrietta/index.html",
+    "icon": "Characters/Henrietta/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "18",
+    "hidden": true
+  },
+  {
+    "id": "HLEB33333",
+    "name": "Arthur",
+    "page": "Characters/HLEB33333/index.html",
+    "icon": "Characters/HLEB33333/assets/icon.png",
+    "universe": "unsorted ocs",
+    "order": "",
+    "hidden": false
+  },
+  {
+    "id": "Horizon Sky",
+    "name": "The Eternal Choir",
+    "page": "Characters/Horizon Sky/index.html",
+    "icon": "Characters/Horizon Sky/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "17",
+    "hidden": true
+  },
+  {
+    "id": "Incarcerate",
+    "name": "The Incarcerate",
+    "page": "Characters/Incarcerate/index.html",
+    "icon": "Characters/Incarcerate/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "6",
+    "hidden": true
+  },
+  {
+    "id": "Jacques",
+    "name": "Jasques",
+    "page": "Characters/Jacques/index.html",
+    "icon": "Characters/Jacques/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "3",
+    "hidden": true
+  },
+  {
+    "id": "Jean",
+    "name": "Jean Luke",
+    "page": "Characters/Jean/index.html",
+    "icon": "Characters/Jean/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "4",
+    "hidden": false
+  },
+  {
+    "id": "Johann",
+    "name": "Johann",
+    "page": "Characters/Johann/index.html",
+    "icon": "Characters/Johann/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "11",
+    "hidden": true
+  },
+  {
+    "id": "Kaleb",
+    "name": "Tormentor",
+    "page": "Characters/Kaleb/index.html",
+    "icon": "Characters/Kaleb/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "16",
+    "hidden": true
+  },
+  {
+    "id": "Kiba",
+    "name": "Arthur",
+    "page": "Characters/Kiba/index.html",
+    "icon": "Characters/Kiba/assets/icon.png",
+    "universe": "Unsorted",
+    "order": "3",
+    "hidden": true
+  },
+  {
+    "id": "Knight",
+    "name": "Knight",
+    "page": "Characters/Knight/index.html",
+    "icon": "Characters/Knight/assets/icon.png",
+    "universe": "Unsorted",
+    "order": "4",
+    "hidden": true
+  },
+  {
+    "id": "Little Pebble",
+    "name": "The Eternal Choir",
+    "page": "Characters/Little Pebble/index.html",
+    "icon": "Characters/Little Pebble/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "24",
+    "hidden": true
+  },
+  {
+    "id": "Louis",
+    "name": "Louis",
+    "page": "Characters/Louis/index.html",
+    "icon": "Characters/Louis/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "5",
+    "hidden": true
+  },
+  {
+    "id": "Madeleine",
+    "name": "Madeleine",
+    "page": "Characters/Madeleine/index.html",
+    "icon": "Characters/Madeleine/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "13",
+    "hidden": true
+  },
+  {
+    "id": "Mantis Dance",
+    "name": "Mantis Dance",
+    "page": "Characters/Mantis Dance/index.html",
+    "icon": "Characters/Mantis Dance/assets/icon.png",
+    "universe": "Warrior Cats",
+    "order": "1",
+    "hidden": false
+  },
+  {
+    "id": "Mikhail",
+    "name": "Mikhail",
+    "page": "Characters/Mikhail/index.html",
+    "icon": "Characters/Mikhail/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "6",
+    "hidden": true
+  },
+  {
+    "id": "Miller",
+    "name": "Tormentor",
+    "page": "Characters/Miller/index.html",
+    "icon": "Characters/Miller/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "15",
+    "hidden": true
+  },
+  {
+    "id": "Monarch",
+    "name": "Monarch",
+    "page": "Characters/Monarch/index.html",
+    "icon": "Characters/Monarch/assets/icon.png",
+    "universe": "Warrior Cats",
+    "order": "3",
+    "hidden": false
+  },
+  {
+    "id": "Mudball",
+    "name": "Arthur",
+    "page": "Characters/Mudball/index.html",
+    "icon": "Characters/Mudball/assets/icon.png",
+    "universe": "Rainworld",
+    "order": "2",
+    "hidden": true
+  },
+  {
+    "id": "Nacre",
+    "name": "Nacre",
+    "page": "Characters/Nacre/index.html",
+    "icon": "Characters/Nacre/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "7",
+    "hidden": true
+  },
+  {
+    "id": "Nikolai",
+    "name": "Nikolai",
+    "page": "Characters/Nikolai/index.html",
+    "icon": "Characters/Nikolai/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "7",
+    "hidden": true
+  },
+  {
+    "id": "Ninth Constellation",
+    "name": "Firstborn Sun",
+    "page": "Characters/Ninth Constellation/index.html",
+    "icon": "Characters/Ninth Constellation/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "43",
+    "hidden": true
+  },
+  {
+    "id": "Obsidian",
+    "name": "Thirteen",
+    "page": "Characters/Obsidian/index.html",
+    "icon": "Characters/Obsidian/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "26",
+    "hidden": true
+  },
+  {
+    "id": "Oceania",
+    "name": "Oceania",
+    "page": "Characters/Oceania/index.html",
+    "icon": "Characters/Oceania/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "8",
+    "hidden": true
+  },
+  {
+    "id": "Pascal",
+    "name": "Pascal",
+    "page": "Characters/Pascal/index.html",
+    "icon": "Characters/Pascal/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "21",
+    "hidden": true
+  },
+  {
+    "id": "Pianoloid",
+    "name": "Arthur",
+    "page": "Characters/Pianoloid/index.html",
+    "icon": "Characters/Pianoloid/assets/icon.png",
+    "universe": "UtauLoids",
+    "order": "2",
+    "hidden": true
+  },
+  {
+    "id": "Pierre",
+    "name": "Pierre Fournier",
+    "page": "Characters/Pierre/index.html",
+    "icon": "Characters/Pierre/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "9",
+    "hidden": false
+  },
+  {
+    "id": "Pursuer",
+    "name": "Pursuer",
+    "page": "Characters/Pursuer/index.html",
+    "icon": "Characters/Pursuer/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "8",
+    "hidden": true
+  },
+  {
+    "id": "R-03N-AA",
+    "name": "Peace maker",
+    "page": "Characters/R-03N-AA/index.html",
+    "icon": "Characters/R-03N-AA/assets/icon.png",
+    "universe": "Hidden",
+    "order": "",
+    "hidden": true
+  },
+  {
+    "id": "Razor",
+    "name": "The Eternal Choir",
+    "page": "Characters/Razor/index.html",
+    "icon": "Characters/Razor/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "23",
+    "hidden": true
+  },
+  {
+    "id": "Red Headed Sentinel",
+    "name": "Red Headed Sentinel",
+    "page": "Characters/Red Headed Sentinel/index.html",
+    "icon": "Characters/Red Headed Sentinel/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "9",
+    "hidden": true
+  },
+  {
+    "id": "Rime Belt",
+    "name": "Surgeon",
+    "page": "Characters/Rime Belt/index.html",
+    "icon": "Characters/Rime Belt/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "10",
+    "hidden": true
+  },
+  {
+    "id": "Riven",
+    "name": "Riven",
+    "page": "Characters/Riven/index.html",
+    "icon": "Characters/Riven/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "11",
+    "hidden": true
+  },
+  {
+    "id": "Rose",
+    "name": "Pierre",
+    "page": "Characters/Rose/index.html",
+    "icon": "Characters/Rose/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "14",
+    "hidden": true
+  },
+  {
+    "id": "Rou",
+    "name": "Thirteen",
+    "page": "Characters/Rou/index.html",
+    "icon": "Characters/Rou/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "33",
+    "hidden": true
+  },
+  {
+    "id": "Rowan Branch",
+    "name": "The Eternal Choir",
+    "page": "Characters/Rowan Branch/index.html",
+    "icon": "Characters/Rowan Branch/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "18",
+    "hidden": true
+  },
+  {
+    "id": "Running River",
+    "name": "Running River",
+    "page": "Characters/Running River/index.html",
+    "icon": "Characters/Running River/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "12",
+    "hidden": true
+  },
+  {
+    "id": "Second Constellation",
+    "name": "Firstborn Sun",
+    "page": "Characters/Second Constellation/index.html",
+    "icon": "Characters/Second Constellation/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "36",
+    "hidden": true
+  },
+  {
+    "id": "Seventh Constellation",
+    "name": "Firstborn Sun",
+    "page": "Characters/Seventh Constellation/index.html",
+    "icon": "Characters/Seventh Constellation/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "41",
+    "hidden": true
+  },
+  {
+    "id": "Sharky",
+    "name": "Arthur",
+    "page": "Characters/Sharky/index.html",
+    "icon": "Characters/Sharky/assets/icon.png",
+    "universe": "Unsorted",
+    "order": "5",
+    "hidden": true
+  },
+  {
+    "id": "Sharp Cutter",
+    "name": "Thirteen",
+    "page": "Characters/Sharp Cutter/index.html",
+    "icon": "Characters/Sharp Cutter/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "27",
+    "hidden": true
+  },
+  {
+    "id": "Sixth Constellation",
+    "name": "Firstborn Sun",
+    "page": "Characters/Sixth Constellation/index.html",
+    "icon": "Characters/Sixth Constellation/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "40",
+    "hidden": true
+  },
+  {
+    "id": "Snail Bark",
+    "name": "Snail Bark",
+    "page": "Characters/Snail Bark/index.html",
+    "icon": "Characters/Snail Bark/assets/icon.png",
+    "universe": "Warrior Cats",
+    "order": "2",
+    "hidden": false
+  },
+  {
+    "id": "Solar Strike",
+    "name": "Solar Strike",
+    "page": "Characters/Solar Strike/index.html",
+    "icon": "Characters/Solar Strike/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "13",
+    "hidden": true
+  },
+  {
+    "id": "SteelTooth",
+    "name": "Thirteen",
+    "page": "Characters/SteelTooth/index.html",
+    "icon": "Characters/SteelTooth/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "25",
+    "hidden": true
+  },
+  {
+    "id": "Sunny",
+    "name": "The Eternal Choir",
+    "page": "Characters/Sunny/index.html",
+    "icon": "Characters/Sunny/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "22",
+    "hidden": true
+  },
+  {
+    "id": "Supreme Accordance",
+    "name": "Supreme Accordance",
+    "page": "Characters/Supreme Accordance/index.html",
+    "icon": "Characters/Supreme Accordance/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "5",
+    "hidden": true
+  },
+  {
+    "id": "Syncopation",
+    "name": "Thirteen",
+    "page": "Characters/Syncopation/index.html",
+    "icon": "Characters/Syncopation/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "31",
+    "hidden": true
+  },
+  {
+    "id": "Tang",
+    "name": "Thirteen",
+    "page": "Characters/Tang/index.html",
+    "icon": "Characters/Tang/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "30",
+    "hidden": true
+  },
+  {
+    "id": "Tenth Constellation",
+    "name": "Firstborn Sun",
+    "page": "Characters/Tenth Constellation/index.html",
+    "icon": "Characters/Tenth Constellation/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "44",
+    "hidden": true
+  },
+  {
+    "id": "Thirteen",
+    "name": "Thirteen",
+    "page": "Characters/TESTING DUMMY/index.html",
+    "icon": "Characters/TESTING DUMMY/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "1",
+    "hidden": false
+  },
+  {
+    "id": "The Eternal Choir",
+    "name": "Eternal Choir",
+    "page": "Characters/The Eternal Choir/index.html",
+    "icon": "Characters/The Eternal Choir/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "14",
+    "hidden": true
+  },
+  {
+    "id": "The Forsworn",
+    "name": "The Forsworn",
+    "page": "Characters/The Forsworn/index.html",
+    "icon": "Characters/The Forsworn/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "15",
+    "hidden": true
+  },
+  {
+    "id": "Theodore",
+    "name": "Centaur",
+    "page": "Characters/Theodore/index.html",
+    "icon": "Characters/Theodore/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "26",
+    "hidden": true
+  },
+  {
+    "id": "Third Constellation",
+    "name": "Firstborn Sun",
+    "page": "Characters/Third Constellation/index.html",
+    "icon": "Characters/Third Constellation/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "37",
+    "hidden": true
+  },
+  {
+    "id": "Thirteen",
+    "name": "Thirteen",
+    "page": "Characters/Thirteen/index.html",
+    "icon": "Characters/Thirteen/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "1",
+    "hidden": false
+  },
+  {
+    "id": "ToeTwister",
+    "name": "Thirteen",
+    "page": "Characters/ToeTwister/index.html",
+    "icon": "Characters/ToeTwister/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "32",
+    "hidden": true
+  },
+  {
+    "id": "Tormentor",
+    "name": "Tormentor",
+    "page": "Characters/Tormentor/index.html",
+    "icon": "Characters/Tormentor/assets/icon.png",
+    "universe": "Guts and Blackpowder",
+    "order": "22",
+    "hidden": true
+  },
+  {
+    "id": "Twelve Constellation",
+    "name": "Firstborn Sun",
+    "page": "Characters/Twelve Constellation/index.html",
+    "icon": "Characters/Twelve Constellation/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "46",
+    "hidden": true
+  },
+  {
+    "id": "Twin Bells",
+    "name": "Surgeon",
+    "page": "Characters/Twin Bells/index.html",
+    "icon": "Characters/Twin Bells/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "34",
+    "hidden": true
+  },
+  {
+    "id": "Verdant Temperance",
+    "name": "The Eternal Choir",
+    "page": "Characters/Verdant Temperance/index.html",
+    "icon": "Characters/Verdant Temperance/assets/icon.png",
+    "universe": "Lost Motion",
+    "order": "16",
+    "hidden": true
+  },
+  {
+    "id": "Violinloid",
+    "name": "Arthur",
+    "page": "Characters/Violinloid/index.html",
+    "icon": "Characters/Violinloid/assets/icon.png",
+    "universe": "UtauLoids",
+    "order": "3",
+    "hidden": true
+  }
+]

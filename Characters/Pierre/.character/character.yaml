@@ -1,0 +1,10 @@
+# Character Engine metadata. Edit this for catalogue-only information.
+id: "Pierre"
+name: "Pierre Fournier"
+universe: "Guts and Blackpowder"
+order: 9
+icon: "assets/icon.png"
+portrait: "assets/portrait.png"
+header: "guts-and-blackpowder"
+page: "index.html"
+hidden: false

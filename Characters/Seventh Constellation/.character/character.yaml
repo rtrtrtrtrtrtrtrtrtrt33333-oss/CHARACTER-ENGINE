@@ -1,0 +1,11 @@
+# Character Engine metadata. Edit this for catalogue-only information.
+id: "Seventh Constellation"
+name: "Firstborn Sun"
+universe: "Lost Motion"
+order: 41
+icon: "assets/icon.png"
+portrait: "assets/portrait.png"
+header: "lost-motion"
+page: "index.html"
+hidden: true
+

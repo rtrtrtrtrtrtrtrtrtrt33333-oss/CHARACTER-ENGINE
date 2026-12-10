@@ -1,0 +1,11 @@
+# Character Engine metadata. Edit this for catalogue-only information.
+id: "Ant"
+name: "assets"
+universe: "Unsorted"
+order: 8
+icon: "assets/icon.png"
+portrait: "assets/portrait.png"
+header: "unsorted-ocs"
+page: "index.html"
+hidden: true
+

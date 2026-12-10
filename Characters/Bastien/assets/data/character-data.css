@@ -1,0 +1,17 @@
+:root {
+  --page-title: "Bastien Luc - Character Profile";
+  --theme-symbol: "🗡🗡🗡";
+  --description: "Bastien Luc is a 56-year-old French general with many years of military experience. Known as a strict and demanding commander, he places great emphasis on discipline, organization, and the execution of orders.";
+  --description-2: "Bastien was born into a well-off family with ties to military and administrative service. He received a good education and initially studied law, but later chose a military path. Despite having the opportunity to leverage his family’s standing, Bastien made a point of never asking his relatives for advancement, choosing instead to build his military career on his own merits. Over the course of his service, he rose through the ranks from a junior position to the rank of general. He later married a woman named Madeleine, though their marriage eventually ended in divorce after a year. Bastien also played an active role in the upbringing of his nephew, Jean, consistently urging him for many years to take his studies and his future more seriously.";
+  --quote: "Fire at will!";
+  --quote-author: "General Bastien";
+  --personality: "Bastien is a demanding, stubborn, and deeply conservative man. He holds himself and others to exceptionally high standards, often leaving little room for mistakes or compromise. His rigid principles and traditional worldview make him resistant to change, even when his convictions are challenged. Althought he for those close to him, his concern often manifests as criticism, unsolicited advice, and an insistence on knowing what's best for everyone.";
+  --trivia: "🗡 He's the youngest child in his family. His older sister, Jean's mother, is three years older than him.| 🗡 He was so outraged by Jean and Pierre's relationship that he actually tried to find Pierre another man, convinced that Pierre deserved better than the \"lazy dumbass\" he considers Jean to be.| 🗡 Probably aroace.| 🗡 He may be divorced from Madeleine, although the two are still practically inseparable.| 🗡 Is genuinely terrified of Madeleine.|";
+  --info-role: "General";
+  --info-origin: "France";
+  --track-1-name: "lorem ipsum";
+  --track-1-artist: "lorem ipsum";
+  --track-2-name: "lorem ipsum";
+  --track-2-artist: "lorem ipsum";
+  --character-universe: "Guts and Blackpowder";
+}

@@ -1,0 +1,11 @@
+# Character Engine metadata. Edit this for catalogue-only information.
+id: "Tormentor"
+name: "Tormentor"
+universe: "Guts and Blackpowder"
+order: 22
+icon: "assets/icon.png"
+portrait: "assets/portrait.png"
+header: "guts-and-blackpowder"
+page: "index.html"
+hidden: true
+

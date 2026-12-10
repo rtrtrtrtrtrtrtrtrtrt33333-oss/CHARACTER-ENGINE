@@ -1,0 +1,11 @@
+# Character Engine metadata. Edit this for catalogue-only information.
+id: "Rime Belt"
+name: "Surgeon"
+universe: "Lost Motion"
+order: 10
+icon: "assets/icon.png"
+portrait: "assets/portrait.png"
+header: "lost-motion"
+page: "index.html"
+hidden: true
+

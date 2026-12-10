@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "preset": "classic-legacy",
+  "generated": [".code/page.html", ".code/style.css", ".code/page.js"],
+  "blocks": ["header", "hero", "description", "appearance", "information", "gallery", "sticky-playlist"]
+}

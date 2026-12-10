@@ -1,0 +1,11 @@
+# Character Engine metadata. Edit this for catalogue-only information.
+id: "Knight"
+name: "Knight"
+universe: "Unsorted"
+order: 4
+icon: "assets/icon.png"
+portrait: "assets/portrait.png"
+header: "unsorted-ocs"
+page: "index.html"
+hidden: true
+

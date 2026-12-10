@@ -1,0 +1,770 @@
+﻿[
+    {
+        "path":  "Characters/Adam/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Amelia/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Andreas/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Ant/assets/images/01_hero-title-pattern.png",
+        "bytes":  5310424
+    },
+    {
+        "path":  "Characters/Ant/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Arthur/assets/images/01_hero-title-pattern.png",
+        "bytes":  5310424
+    },
+    {
+        "path":  "Characters/Arthur/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Bastien/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Bread/assets/images/01_hero-title-pattern.png",
+        "bytes":  5310424
+    },
+    {
+        "path":  "Characters/Bread/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Casper/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Celloloid/assets/images/01_hero-title-pattern.png",
+        "bytes":  5310424
+    },
+    {
+        "path":  "Characters/Celloloid/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Centaur/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/CHARACTER ENGINE TEST/assets/images/02_description-05.png",
+        "bytes":  102567
+    },
+    {
+        "path":  "Characters/Coffee/assets/images/01_hero-title-pattern.png",
+        "bytes":  165595
+    },
+    {
+        "path":  "Characters/Coffee/assets/images/02_description-01.gif",
+        "bytes":  3039206
+    },
+    {
+        "path":  "Characters/Coffee/assets/images/02_description-02.png",
+        "bytes":  126033
+    },
+    {
+        "path":  "Characters/Coffee/assets/images/02_description-03.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Coffee/assets/images/02_description-04.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Coffee/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Copper Spire/assets/images/01_hero-title-pattern.png",
+        "bytes":  13712101
+    },
+    {
+        "path":  "Characters/Copper Spire/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Creek/assets/images/02_description-01.png",
+        "bytes":  2916677
+    },
+    {
+        "path":  "Characters/Creek/assets/images/02_description-02.png",
+        "bytes":  1077531
+    },
+    {
+        "path":  "Characters/Creek/assets/images/02_description-03.png",
+        "bytes":  41838
+    },
+    {
+        "path":  "Characters/Creek/assets/images/02_description-04.png",
+        "bytes":  167135
+    },
+    {
+        "path":  "Characters/Creek/assets/images/02_description-05.png",
+        "bytes":  102567
+    },
+    {
+        "path":  "Characters/Dawn Breaker/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Drumloid/assets/images/01_hero-title-pattern.png",
+        "bytes":  5310424
+    },
+    {
+        "path":  "Characters/Drumloid/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Dusk/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Eighth Constellation/assets/images/01_hero-title-pattern2.png",
+        "bytes":  25632
+    },
+    {
+        "path":  "Characters/Eighth Constellation/assets/images/02_description-05.png",
+        "bytes":  119327
+    },
+    {
+        "path":  "Characters/Eleventh Constellation/assets/images/01_hero-title-pattern2.png",
+        "bytes":  25632
+    },
+    {
+        "path":  "Characters/Eleventh Constellation/assets/images/02_description-05.png",
+        "bytes":  119327
+    },
+    {
+        "path":  "Characters/Elise/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Fartloid/assets/images/01_hero-title-pattern.png",
+        "bytes":  5310424
+    },
+    {
+        "path":  "Characters/Fartloid/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Fifth Constellation/assets/images/01_hero-title-pattern2.png",
+        "bytes":  25632
+    },
+    {
+        "path":  "Characters/Fifth Constellation/assets/images/02_description-05.png",
+        "bytes":  119327
+    },
+    {
+        "path":  "Characters/Firstborn Sun/assets/images/01_hero-title-pattern2.png",
+        "bytes":  25632
+    },
+    {
+        "path":  "Characters/Firstborn Sun/assets/images/02_description-05.png",
+        "bytes":  119327
+    },
+    {
+        "path":  "Characters/Fly Whisker/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Fourth Constellation/assets/images/01_hero-title-pattern2.png",
+        "bytes":  25632
+    },
+    {
+        "path":  "Characters/Fourth Constellation/assets/images/02_description-05.png",
+        "bytes":  119327
+    },
+    {
+        "path":  "Characters/Fraud/assets/images/01_hero-title-pattern.png",
+        "bytes":  5310424
+    },
+    {
+        "path":  "Characters/Fraud/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Frosted/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Goddess/assets/images/01_hero-title-pattern.png",
+        "bytes":  5310424
+    },
+    {
+        "path":  "Characters/Goddess/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Grandmaman/assets/images/01_hero-title-pattern.png",
+        "bytes":  5310424
+    },
+    {
+        "path":  "Characters/Grandmaman/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Griefborne/assets/images/01_hero-title-pattern.png",
+        "bytes":  5310424
+    },
+    {
+        "path":  "Characters/Griefborne/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Guillaume/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Gustaf/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Halcyon/assets/images/02_description-05.png",
+        "bytes":  102567
+    },
+    {
+        "path":  "Characters/Henrietta/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/HLEB33333/assets/images/01_hero-title-pattern.png",
+        "bytes":  5310424
+    },
+    {
+        "path":  "Characters/HLEB33333/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Horizon Sky/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Incarcerate/assets/images/02_description-05.png",
+        "bytes":  102567
+    },
+    {
+        "path":  "Characters/Jacques/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Jean/assets/images/01_hero-title-pattern.gif",
+        "bytes":  814729
+    },
+    {
+        "path":  "Characters/Jean/assets/images/01_hero-title-pattern.png",
+        "bytes":  165595
+    },
+    {
+        "path":  "Characters/Jean/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Johann/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Kaleb/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Kaleb/assets/images/1bhj.png",
+        "bytes":  111242
+    },
+    {
+        "path":  "Characters/Kiba/assets/images/01_hero-title-pattern.png",
+        "bytes":  5310424
+    },
+    {
+        "path":  "Characters/Kiba/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Knight/assets/images/01_hero-title-pattern.png",
+        "bytes":  5310424
+    },
+    {
+        "path":  "Characters/Knight/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Little Pebble/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Louis/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Madeleine/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/MantisDance/assets/images/00_backgrounds-background.gif",
+        "bytes":  1995384
+    },
+    {
+        "path":  "Characters/MantisDance/assets/images/01_hero-title-pattern.png",
+        "bytes":  5310424
+    },
+    {
+        "path":  "Characters/MantisDance/assets/images/02_description-01.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/MantisDance/assets/images/02_description-02.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/MantisDance/assets/images/02_description-03.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/MantisDance/assets/images/02_description-04.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/MantisDance/assets/images/02_description-05.gif",
+        "bytes":  1297017
+    },
+    {
+        "path":  "Characters/MantisDance/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/MantisDance/assets/images/02_information-side-image.png",
+        "bytes":  29123
+    },
+    {
+        "path":  "Characters/MantisDance/assets/images/04_gallery-01.gif",
+        "bytes":  1022838
+    },
+    {
+        "path":  "Characters/MantisDance/assets/images/05_playlist-background.gif",
+        "bytes":  1297017
+    },
+    {
+        "path":  "Characters/Mikhail/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Miller/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Miller/assets/images/1bhj.png",
+        "bytes":  111242
+    },
+    {
+        "path":  "Characters/Monarch/assets/images/01_hero-title-pattern.png",
+        "bytes":  5310424
+    },
+    {
+        "path":  "Characters/Monarch/assets/images/02_description-01.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Monarch/assets/images/02_description-02.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Monarch/assets/images/02_description-03.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Monarch/assets/images/02_description-04.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Monarch/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Monarch/assets/images/02_information-side-image.png",
+        "bytes":  29123
+    },
+    {
+        "path":  "Characters/Monarch/assets/images/03_appearance-extra-01.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Monarch/assets/images/03_appearance-extra-02.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Monarch/assets/images/03_appearance-extra-03.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Monarch/assets/images/04_gallery-01.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Monarch/assets/images/04_gallery-02.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Monarch/assets/images/04_gallery-03.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Monarch/assets/images/04_gallery-04.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Monarch/assets/images/04_gallery-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Monarch/assets/images/04_gallery-06.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Mudball/assets/images/01_hero-title-pattern.png",
+        "bytes":  5310424
+    },
+    {
+        "path":  "Characters/Mudball/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Nacre/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Nikolai/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Ninth Constellation/assets/images/01_hero-title-pattern2.png",
+        "bytes":  25632
+    },
+    {
+        "path":  "Characters/Ninth Constellation/assets/images/02_description-05.png",
+        "bytes":  119327
+    },
+    {
+        "path":  "Characters/Obsidian/assets/images/02_description-05.png",
+        "bytes":  102567
+    },
+    {
+        "path":  "Characters/Oceania/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Pascal/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Pianoloid/assets/images/01_hero-title-pattern.png",
+        "bytes":  5310424
+    },
+    {
+        "path":  "Characters/Pianoloid/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Pierre/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Pursuer/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/R-03N-AA/assets/images/01_hero-title-pattern.png",
+        "bytes":  165595
+    },
+    {
+        "path":  "Characters/R-03N-AA/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Razor/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Red Headed Sentinel/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Rime Belt/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Riven/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Rose/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Rou/assets/images/02_description-05.png",
+        "bytes":  102567
+    },
+    {
+        "path":  "Characters/Rowan Branch/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Running River/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Second Constellation/assets/images/01_hero-title-pattern2.png",
+        "bytes":  25632
+    },
+    {
+        "path":  "Characters/Second Constellation/assets/images/02_description-05.png",
+        "bytes":  119327
+    },
+    {
+        "path":  "Characters/Seventh Constellation/assets/images/01_hero-title-pattern2.png",
+        "bytes":  25632
+    },
+    {
+        "path":  "Characters/Seventh Constellation/assets/images/02_description-05.png",
+        "bytes":  119327
+    },
+    {
+        "path":  "Characters/Sharky/assets/images/01_hero-title-pattern.png",
+        "bytes":  5310424
+    },
+    {
+        "path":  "Characters/Sharky/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Sharp Cutter/assets/images/02_description-05.png",
+        "bytes":  102567
+    },
+    {
+        "path":  "Characters/Sixth Constellation/assets/images/01_hero-title-pattern2.png",
+        "bytes":  25632
+    },
+    {
+        "path":  "Characters/Sixth Constellation/assets/images/02_description-05.png",
+        "bytes":  119327
+    },
+    {
+        "path":  "Characters/SnailBark/assets/images/00_backgrounds-background.gif",
+        "bytes":  7415570
+    },
+    {
+        "path":  "Characters/SnailBark/assets/images/01_hero-title-pattern.png",
+        "bytes":  5310424
+    },
+    {
+        "path":  "Characters/SnailBark/assets/images/02_description-01.gif",
+        "bytes":  721279
+    },
+    {
+        "path":  "Characters/SnailBark/assets/images/02_description-01.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/SnailBark/assets/images/02_description-02.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/SnailBark/assets/images/02_description-03.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/SnailBark/assets/images/02_description-04.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/SnailBark/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/SnailBark/assets/images/02_information-side-image.gif",
+        "bytes":  643905
+    },
+    {
+        "path":  "Characters/SnailBark/assets/images/03_appearance-extra-01.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/SnailBark/assets/images/03_appearance-extra-02.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/SnailBark/assets/images/03_appearance-extra-03.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/SnailBark/assets/images/04_gallery-01.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/SnailBark/assets/images/04_gallery-02.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/SnailBark/assets/images/04_gallery-03.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/SnailBark/assets/images/04_gallery-04.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/SnailBark/assets/images/04_gallery-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/SnailBark/assets/images/04_gallery-06.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/SnailBark/assets/images/05_playlist-background.gif",
+        "bytes":  721279
+    },
+    {
+        "path":  "Characters/Solar Strike/assets/images/02_description-01.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Solar Strike/assets/images/02_description-02.gif",
+        "bytes":  2978965
+    },
+    {
+        "path":  "Characters/Solar Strike/assets/images/02_description-03.gif",
+        "bytes":  1796485
+    },
+    {
+        "path":  "Characters/Solar Strike/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/SteelTooth/assets/images/02_description-05.png",
+        "bytes":  102567
+    },
+    {
+        "path":  "Characters/Sunny/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Supreme Accordance/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Syncopation/assets/images/02_description-05.png",
+        "bytes":  102567
+    },
+    {
+        "path":  "Characters/Tang/assets/images/02_description-05.png",
+        "bytes":  102567
+    },
+    {
+        "path":  "Characters/Tenth Constellation/assets/images/01_hero-title-pattern2.png",
+        "bytes":  25632
+    },
+    {
+        "path":  "Characters/Tenth Constellation/assets/images/02_description-05.png",
+        "bytes":  119327
+    },
+    {
+        "path":  "Characters/TESTING DUMMY/assets/images/02_description-05.png",
+        "bytes":  102567
+    },
+    {
+        "path":  "Characters/The Eternal Choir/assets/images/02_description-05.png",
+        "bytes":  102567
+    },
+    {
+        "path":  "Characters/The Forsworn/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Theodore/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Third Constellation/assets/images/01_hero-title-pattern2.png",
+        "bytes":  25632
+    },
+    {
+        "path":  "Characters/Third Constellation/assets/images/02_description-05.png",
+        "bytes":  119327
+    },
+    {
+        "path":  "Characters/Thirteen/assets/images/02_description-01.gif",
+        "bytes":  322612
+    },
+    {
+        "path":  "Characters/Thirteen/assets/images/02_description-03.png",
+        "bytes":  41838
+    },
+    {
+        "path":  "Characters/Thirteen/assets/images/02_description-04.png",
+        "bytes":  167135
+    },
+    {
+        "path":  "Characters/Thirteen/assets/images/02_description-05.gif",
+        "bytes":  1517548
+    },
+    {
+        "path":  "Characters/Thirteen/assets/images/02_description-05.png",
+        "bytes":  102567
+    },
+    {
+        "path":  "Characters/Thirteen/assets/images/03_appearance-extra-01.png",
+        "bytes":  2916677
+    },
+    {
+        "path":  "Characters/Thirteen/assets/images/03_appearance-extra-03.png",
+        "bytes":  499878
+    },
+    {
+        "path":  "Characters/Thirteen/assets/images/04_gallery-03.png",
+        "bytes":  41838
+    },
+    {
+        "path":  "Characters/ToeTwister/assets/images/02_description-05.png",
+        "bytes":  102567
+    },
+    {
+        "path":  "Characters/Tormentor/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Tormentor/assets/images/1bhj.png",
+        "bytes":  111242
+    },
+    {
+        "path":  "Characters/Twelve Constellation/assets/images/01_hero-title-pattern2.png",
+        "bytes":  25632
+    },
+    {
+        "path":  "Characters/Twelve Constellation/assets/images/02_description-05.png",
+        "bytes":  119327
+    },
+    {
+        "path":  "Characters/Twin Bells/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Verdant Temperance/assets/images/02_description-05.png",
+        "bytes":  296882
+    },
+    {
+        "path":  "Characters/Violinloid/assets/images/01_hero-title-pattern.png",
+        "bytes":  5310424
+    },
+    {
+        "path":  "Characters/Violinloid/assets/images/02_description-05.png",
+        "bytes":  296882
+    }
+]

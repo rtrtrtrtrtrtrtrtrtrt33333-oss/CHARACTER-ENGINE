@@ -1,0 +1,11 @@
+# Character Engine metadata. Edit this for catalogue-only information.
+id: "Horizon Sky"
+name: "The Eternal Choir"
+universe: "Lost Motion"
+order: 17
+icon: "assets/icon.png"
+portrait: "assets/portrait.png"
+header: "lost-motion"
+page: "index.html"
+hidden: true
+

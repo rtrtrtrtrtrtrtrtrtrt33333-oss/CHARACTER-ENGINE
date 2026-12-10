@@ -1,0 +1,10 @@
+# Character Engine metadata. Edit this for catalogue-only information.
+id: "Snail Bark"
+name: "Snail Bark"
+universe: "Warrior Cats"
+order: 2
+icon: "assets/icon.png"
+portrait: "assets/portrait.png"
+header: "unsorted-ocs"
+page: "index.html"
+hidden: false

@@ -1,0 +1,11 @@
+# Character Engine metadata. Edit this for catalogue-only information.
+id: "Johann"
+name: "Johann"
+universe: "Guts and Blackpowder"
+order: 11
+icon: "assets/icon.png"
+portrait: "assets/portrait.png"
+header: "guts-and-blackpowder"
+page: "index.html"
+hidden: true
+

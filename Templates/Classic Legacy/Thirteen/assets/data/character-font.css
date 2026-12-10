@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Caesar+Dressing&family=Rubik+Glitch&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cutive+Mono&display=swap');
+
+:root {
+  --font-accent: "Audiowide", sans-serif;
+  --font-primary: "Times New Roman", Times, serif;
+  --font-secondary: "Cutive Mono", monospace;
+}

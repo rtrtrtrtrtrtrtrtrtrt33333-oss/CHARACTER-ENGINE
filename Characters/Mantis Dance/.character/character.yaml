@@ -1,0 +1,10 @@
+# Character Engine metadata. Edit this for catalogue-only information.
+id: "Mantis Dance"
+name: "Mantis Dance"
+universe: "Warrior Cats"
+order: 1
+icon: "assets/icon.png"
+portrait: "assets/portrait.png"
+header: "unsorted-ocs"
+page: "index.html"
+hidden: false

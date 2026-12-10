@@ -1,0 +1,11 @@
+# Character Engine metadata. Edit this for catalogue-only information.
+id: "Copper Spire"
+name: "Copper Spire"
+universe: "Lost Motion"
+order: 3
+icon: "assets/icon.png"
+portrait: "assets/portrait.png"
+header: "lost-motion"
+page: "index.html"
+hidden: true
+

@@ -1,0 +1,11 @@
+# Character Engine metadata. Edit this for catalogue-only information.
+id: "Twin Bells"
+name: "Surgeon"
+universe: "Lost Motion"
+order: 34
+icon: "assets/icon.png"
+portrait: "assets/portrait.png"
+header: "lost-motion"
+page: "index.html"
+hidden: true
+

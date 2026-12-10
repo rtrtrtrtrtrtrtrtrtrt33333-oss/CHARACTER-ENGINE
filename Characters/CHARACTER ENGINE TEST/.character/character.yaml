@@ -1,0 +1,10 @@
+# Character Engine metadata. Edit this for catalogue-only information.
+id: "CHARACTER ENGINE TEST"
+name: "Character Engine Test"
+universe: "Lost Motion"
+icon: "assets/icon.png"
+portrait: "assets/portrait.png"
+header: "lost-motion"
+page: "index.html"
+hidden: true
+

@@ -1,0 +1,232 @@
+{
+  "schema": "character-page-layout",
+  "version": 1,
+  "preset": "classic-legacy",
+  "components": [
+    {
+      "id": "header",
+      "type": "header"
+    },
+    {
+      "id": "hero",
+      "type": "hero",
+      "banner": "--hero-banner"
+    },
+    {
+      "id": "description",
+      "type": "section",
+      "title": "Description",
+      "text": [
+        "--description",
+        "--description-2"
+      ],
+      "images": [
+        "--description-image-1",
+        "--description-image-2",
+        "--description-image-3",
+        "--description-image-4"
+      ]
+    },
+    {
+      "id": "appearance",
+      "type": "section",
+      "title": "Appearance",
+      "image": "--appearance-main"
+    },
+    {
+      "id": "information",
+      "type": "section",
+      "title": "Information",
+      "fields": [
+        "--info-role",
+        "--info-origin",
+        "--personality",
+        "--trivia"
+      ]
+    },
+    {
+      "id": "gallery",
+      "type": "gallery",
+      "source": "assets/gallery/gallery.json"
+    },
+    {
+      "id": "playlist",
+      "type": "playlist",
+      "sticky": true,
+      "icon": "--infobox-image",
+      "quote": [
+        "--quote",
+        "--quote-author"
+      ],
+      "tracks": [
+        "--track-1-name",
+        "--track-2-name"
+      ]
+    }
+  ],
+  "bindings": {
+    "data": {
+      "--page-title": "\"Thirteen - Character Profile\"",
+      "--theme-symbol": "\"✦\"",
+      "--description": "\"Thirteen is a sentient ascended, solemn wanderer that crossed countless ruins and lands and fierce warrior. Unlike most of their kind who is driven by mindless hunger, they possess the ability to acknowledge themselves. They belong to no place, still an enemy to remaining communities left by empires.\"",
+      "--description-2": "\"Thirteen emerged after the Ascension destroyed Clans of Nests. Infection got into the corpse shell of Frostbitten: a combatant who perished during the catastrophe, developing it's own conscience. They began their journey across the Web in order to slay Constellations and Firstborn Sun.\"",
+      "--quote": "\"All of you monstrosities should have rotted away... But you are surprisingly stubborn.\"",
+      "--quote-author": "\"Peace Maker\"",
+      "--personality": "\"Thirteen usually are calm and reserved, although they tend to get irritated and hot-tempered easily. They never backed down to protect themselves, not fearing to engage in brutal brawls if necessary. They aren't devoid of empathy, but also capable of commiting truly cruel deeds in order to reach their goals.\"",
+      "--trivia": "\"✦  Their red cloak is actually flesh, over time it good smoother surface and more clear patterns, when they get irritated veins and flesh fibers get more pronounced| ✦ Majority Artificials are hostile towards them, even acknowleging their intelligence, and Thirteen is hostile towards them as well| ✦ Swears sometimes, doesn't really care about manners |✦ Thirteen easily adopts different fighting styles, but Frostbitten's original shell was made as tank and heavy combatant\"",
+      "--info-role": "\"Wanderer ✦ Ascended\"",
+      "--info-origin": "\"Clans of Nest\"",
+      "--track-1-name": "\"Voiceclaim: San\"",
+      "--track-1-artist": "\"The Princess Mononoke\"",
+      "--track-2-name": "\"Endless Desert\"",
+      "--track-2-artist": "\"Alto's Odyssey\"",
+      "--character-universe": "\"Lost Motion\""
+    },
+    "colors": {
+      "--quote-text-color": "#ffffff",
+      "--text-color-primary": "#e3e8f2",
+      "--text-color-secondary": "#b2baca",
+      "--background-main": "#181b22",
+      "--background-primary": "#353b47",
+      "--background-secondary": "#4a4f5b",
+      "--background-tertiary": "#5d626d",
+      "--color-accent": "#d63a42",
+      "--color-palette-1": "#ffffff",
+      "--color-palette-2": "#afbde0",
+      "--color-palette-3": "#606673",
+      "--color-palette-4": "#2a2e39",
+      "--color-palette-5": "#d63a42",
+      "--playlist-text-color-primary": "#edf0f4",
+      "--playlist-text-color-secondary": "#edf0f4",
+      "--playlist-head-text-color-primary": "#edf0f4",
+      "--playlist-head-text-color-secondary": "#edf0f4",
+      "--playlist-head-text-color-tertiary": "#bbc4d0"
+    },
+    "links": {
+      "--hero-banner": "url('../banner.png')",
+      "--page-background": "url('https://i.pinimg.com/1200x/a5/d1/2c/a5d12c087f196aca5574ea12abac02aa.jpg')",
+      "--background-main-pattern": "url('https://i.pinimg.com/736x/51/04/28/5104283fc9a5a62c1b1e8ed8ac086d1c.jpg')",
+      "--infobox-image": "url('../icon.png')",
+      "--description-image-1": "url('https://i.pinimg.com/originals/78/c5/06/78c50632145c84f36c1c629f7d88875f.gif')",
+      "--description-image-2": "url('https://i.pinimg.com/originals/ed/2b/9f/ed2b9fd4497b184ba5043c0a34214a55.gif')",
+      "--description-image-3": "url('https://i.pinimg.com/originals/ce/ae/0a/ceae0a5613032f5cef0045dc3b8f55e6.gif')",
+      "--description-image-4": "url('https://i.pinimg.com/originals/89/c2/84/89c2841a0385cf4a9f804696a00379ef.gif')",
+      "--playlist-background": "url('https://i.pinimg.com/originals/11/eb/ec/11ebecc7ef79b915f6ee2ca33a5b526a.gif')",
+      "--playlist-track-1": "url('../playlist/Princess Mononoke San.mp3')",
+      "--playlist-track-2": "url('../playlist/An Endless Desert.mp3')",
+      "--appearance-main": "url('../portrait.png')",
+      "--information-side-image": "url('https://i.pinimg.com/originals/78/c5/06/78c50632145c84f36c1c629f7d88875f.gif')"
+    }
+  },
+  "generated": [
+    ".code/page.html",
+    ".code/style.css",
+    ".code/page.js"
+  ],
+  "constructor": {
+    "blocks": [
+      {
+        "id": 33,
+        "type": "floating",
+        "content": "Panel",
+        "imageUrl": "",
+        "headingLevel": "h1",
+        "style": {
+          "padding": "18",
+          "background": "#dedbd4",
+          "color": "#242424",
+          "borderColor": "#9b978f",
+          "borderWidth": "1",
+          "radius": "0",
+          "fontSize": "16",
+          "width": "34",
+          "minHeight": "180",
+          "x": "40",
+          "y": "40",
+          "z": "1"
+        },
+        "children": [],
+        "dataBinding": "--character-universe"
+      },
+      {
+        "id": 34,
+        "type": "floating",
+        "content": "Panel",
+        "imageUrl": "",
+        "headingLevel": "h1",
+        "style": {
+          "padding": "18",
+          "background": "#dedbd4",
+          "color": "#242424",
+          "borderColor": "#9b978f",
+          "borderWidth": "1",
+          "radius": "0",
+          "fontSize": "16",
+          "width": "34",
+          "minHeight": "180",
+          "x": "16",
+          "y": "709",
+          "z": "2"
+        },
+        "children": []
+      },
+      {
+        "id": 35,
+        "type": "floating",
+        "content": "Panel",
+        "imageUrl": "",
+        "headingLevel": "h1",
+        "style": {
+          "padding": "18",
+          "background": "#dedbd4",
+          "color": "#242424",
+          "borderColor": "#9b978f",
+          "borderWidth": "1",
+          "radius": "0",
+          "fontSize": "16",
+          "width": "34",
+          "minHeight": "180",
+          "x": "16",
+          "y": "1427",
+          "z": "3"
+        },
+        "children": []
+      },
+      {
+        "id": 36,
+        "type": "text",
+        "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Добавь свой текст в панели справа.",
+        "imageUrl": "",
+        "headingLevel": "h1",
+        "style": {
+          "padding": "0",
+          "background": "transparent",
+          "color": "#242424",
+          "borderColor": "#242424",
+          "borderWidth": "0",
+          "radius": "0",
+          "fontSize": "16",
+          "width": "34",
+          "minHeight": "0",
+          "x": "571",
+          "y": "368",
+          "z": "4"
+        },
+        "children": []
+      }
+    ],
+    "nextId": 37,
+    "pageStyle": {
+      "bodyBackground": "#707070",
+      "bodyImage": "",
+      "bodyImageBlur": "0",
+      "bodyColor": "#f2f0ec",
+      "bodyFont": "system-ui, sans-serif",
+      "pageMinHeight": "1200",
+      "fitToScreen": true,
+      "pageBackground": "#f7f6f3",
+      "pageWidth": "1200",
+      "pagePadding": "40"
+    }
+  }
+}

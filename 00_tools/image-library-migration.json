@@ -1,0 +1,3950 @@
+﻿[
+    {
+        "character":  "Adam",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Adam",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Adam",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Adam",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Adam",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Adam",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Adam",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Amelia",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Amelia",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Amelia",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Amelia",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Amelia",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Amelia",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Amelia",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Andreas",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Andreas",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Andreas",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Andreas",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Andreas",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Andreas",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Andreas",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Ant",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Ant",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Ant",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Ant",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Ant",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Ant",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Ant",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Arthur",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Arthur",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Arthur",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Arthur",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Arthur",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Arthur",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Arthur",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Bastien",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Bastien",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Bastien",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Bastien",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Bastien",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Bastien",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Bastien",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Bread",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Bread",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Bread",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Bread",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Bread",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Bread",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Bread",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Casper",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Casper",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Casper",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Casper",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Casper",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Casper",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Casper",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Celloloid",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Celloloid",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Celloloid",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Celloloid",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Celloloid",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Celloloid",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Celloloid",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Centaur",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Centaur",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Centaur",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Centaur",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Centaur",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Centaur",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Centaur",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "CHARACTER ENGINE TEST",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "CHARACTER ENGINE TEST",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "CHARACTER ENGINE TEST",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "CHARACTER ENGINE TEST",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "CHARACTER ENGINE TEST",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "CHARACTER ENGINE TEST",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "CHARACTER ENGINE TEST",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Coffee",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Coffee",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Coffee",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Coffee",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Coffee",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Coffee",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Coffee",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Copper Spire",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Copper Spire",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Copper Spire",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Copper Spire",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Copper Spire",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Copper Spire",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Copper Spire",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Creek",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Creek",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Creek",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Creek",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Creek",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Creek",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Creek",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Dawn Breaker",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Dawn Breaker",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Dawn Breaker",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Dawn Breaker",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Dawn Breaker",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Dawn Breaker",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Dawn Breaker",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Drumloid",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Drumloid",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Drumloid",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Drumloid",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Drumloid",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Drumloid",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Drumloid",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Dusk",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Dusk",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Dusk",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Dusk",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Dusk",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Dusk",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Dusk",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Eighth Constellation",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Eighth Constellation",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Eighth Constellation",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Eighth Constellation",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Eighth Constellation",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Eighth Constellation",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Eighth Constellation",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Eleventh Constellation",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Eleventh Constellation",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Eleventh Constellation",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Eleventh Constellation",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Eleventh Constellation",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Eleventh Constellation",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Eleventh Constellation",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Elise",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Elise",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Elise",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Elise",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Elise",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Elise",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Elise",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Fartloid",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Fartloid",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Fartloid",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Fartloid",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Fartloid",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Fartloid",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Fartloid",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Fifth Constellation",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Fifth Constellation",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Fifth Constellation",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Fifth Constellation",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Fifth Constellation",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Fifth Constellation",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Fifth Constellation",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Firstborn Sun",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Firstborn Sun",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Firstborn Sun",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Firstborn Sun",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Firstborn Sun",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Firstborn Sun",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Firstborn Sun",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Fly Whisker",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Fly Whisker",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Fly Whisker",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Fly Whisker",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Fly Whisker",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Fly Whisker",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Fly Whisker",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Fourth Constellation",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Fourth Constellation",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Fourth Constellation",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Fourth Constellation",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Fourth Constellation",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Fourth Constellation",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Fourth Constellation",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Fraud",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Fraud",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Fraud",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Fraud",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Fraud",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Fraud",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Fraud",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Frosted",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Frosted",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Frosted",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Frosted",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Frosted",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Frosted",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Frosted",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Goddess",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Goddess",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Goddess",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Goddess",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Goddess",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Goddess",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Goddess",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Grandmaman",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Grandmaman",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Grandmaman",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Grandmaman",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Grandmaman",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Grandmaman",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Grandmaman",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Griefborne",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Griefborne",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Griefborne",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Griefborne",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Griefborne",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Griefborne",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Griefborne",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Guillaume",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Guillaume",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Guillaume",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Guillaume",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Guillaume",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Guillaume",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Guillaume",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Gustaf",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Gustaf",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Gustaf",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Gustaf",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Gustaf",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Gustaf",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Gustaf",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Halcyon",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Halcyon",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Halcyon",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Halcyon",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Halcyon",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Halcyon",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Halcyon",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Henrietta",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Henrietta",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Henrietta",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Henrietta",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Henrietta",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Henrietta",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Henrietta",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "HLEB33333",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "HLEB33333",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "HLEB33333",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "HLEB33333",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "HLEB33333",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "HLEB33333",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "HLEB33333",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Horizon Sky",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Horizon Sky",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Horizon Sky",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Horizon Sky",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Horizon Sky",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Horizon Sky",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Horizon Sky",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Incarcerate",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Incarcerate",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Incarcerate",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Incarcerate",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Incarcerate",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Incarcerate",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Incarcerate",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Jacques",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Jacques",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Jacques",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Jacques",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Jacques",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Jacques",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Jacques",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Jean",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Jean",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Jean",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Jean",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Jean",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Jean",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Jean",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Johann",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Johann",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Johann",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Johann",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Johann",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Johann",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Johann",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Kaleb",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Kaleb",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Kaleb",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Kaleb",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Kaleb",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Kaleb",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Kaleb",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Kiba",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Kiba",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Kiba",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Kiba",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Kiba",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Kiba",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Kiba",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Knight",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Knight",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Knight",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Knight",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Knight",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Knight",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Knight",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Little Pebble",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Little Pebble",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Little Pebble",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Little Pebble",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Little Pebble",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Little Pebble",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Little Pebble",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Louis",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Louis",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Louis",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Louis",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Louis",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Louis",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Louis",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Madeleine",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Madeleine",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Madeleine",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Madeleine",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Madeleine",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Madeleine",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Madeleine",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "MantisDance",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "MantisDance",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "MantisDance",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "MantisDance",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "MantisDance",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "MantisDance",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "MantisDance",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Mikhail",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Mikhail",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Mikhail",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Mikhail",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Mikhail",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Mikhail",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Mikhail",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Miller",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Miller",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Miller",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Miller",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Miller",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Miller",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Miller",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Monarch",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Monarch",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Monarch",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Monarch",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Monarch",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.gif",
+        "target":  "image-005.gif"
+    },
+    {
+        "character":  "Monarch",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.gif",
+        "target":  "image-006.gif"
+    },
+    {
+        "character":  "Monarch",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.gif",
+        "target":  "image-007.gif"
+    },
+    {
+        "character":  "Mudball",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Mudball",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Mudball",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Mudball",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Mudball",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Mudball",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Mudball",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Nacre",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Nacre",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Nacre",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Nacre",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Nacre",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Nacre",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Nacre",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Nikolai",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Nikolai",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Nikolai",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Nikolai",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Nikolai",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Nikolai",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Nikolai",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Ninth Constellation",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Ninth Constellation",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Ninth Constellation",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Ninth Constellation",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Ninth Constellation",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Ninth Constellation",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Ninth Constellation",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Obsidian",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Obsidian",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Obsidian",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Obsidian",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Obsidian",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Obsidian",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Obsidian",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Oceania",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Oceania",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Oceania",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Oceania",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Oceania",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Oceania",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Oceania",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Pascal",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Pascal",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Pascal",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Pascal",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Pascal",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Pascal",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Pascal",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Pianoloid",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Pianoloid",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Pianoloid",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Pianoloid",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Pianoloid",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Pianoloid",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Pianoloid",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Pierre",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Pierre",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Pierre",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Pierre",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Pierre",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Pierre",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Pierre",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Pursuer",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Pursuer",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Pursuer",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Pursuer",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Pursuer",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Pursuer",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Pursuer",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "R-03N-AA",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "R-03N-AA",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "R-03N-AA",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "R-03N-AA",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "R-03N-AA",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "R-03N-AA",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "R-03N-AA",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Razor",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Razor",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Razor",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Razor",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Razor",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Razor",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Razor",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Red Headed Sentinel",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Red Headed Sentinel",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Red Headed Sentinel",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Red Headed Sentinel",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Red Headed Sentinel",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Red Headed Sentinel",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Red Headed Sentinel",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Rime Belt",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Rime Belt",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Rime Belt",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Rime Belt",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Rime Belt",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Rime Belt",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Rime Belt",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Riven",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Riven",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Riven",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Riven",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Riven",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Riven",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Riven",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Rose",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Rose",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Rose",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Rose",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Rose",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Rose",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Rose",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Rou",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Rou",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Rou",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Rou",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Rou",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Rou",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Rou",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Rowan Branch",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Rowan Branch",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Rowan Branch",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Rowan Branch",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Rowan Branch",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Rowan Branch",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Rowan Branch",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Running River",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Running River",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Running River",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Running River",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Running River",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Running River",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Running River",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Second Constellation",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Second Constellation",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Second Constellation",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Second Constellation",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Second Constellation",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Second Constellation",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Second Constellation",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Seventh Constellation",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Seventh Constellation",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Seventh Constellation",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Seventh Constellation",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Seventh Constellation",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Seventh Constellation",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Seventh Constellation",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Sharky",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Sharky",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Sharky",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Sharky",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Sharky",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Sharky",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Sharky",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Sharp Cutter",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Sharp Cutter",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Sharp Cutter",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Sharp Cutter",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Sharp Cutter",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Sharp Cutter",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Sharp Cutter",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Sixth Constellation",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Sixth Constellation",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Sixth Constellation",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Sixth Constellation",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Sixth Constellation",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Sixth Constellation",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Sixth Constellation",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "SnailBark",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "SnailBark",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "SnailBark",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "SnailBark",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "SnailBark",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.gif",
+        "target":  "image-005.gif"
+    },
+    {
+        "character":  "SnailBark",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.gif",
+        "target":  "image-006.gif"
+    },
+    {
+        "character":  "SnailBark",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.gif",
+        "target":  "image-007.gif"
+    },
+    {
+        "character":  "Solar Strike",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Solar Strike",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Solar Strike",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Solar Strike",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Solar Strike",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Solar Strike",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Solar Strike",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "SteelTooth",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "SteelTooth",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "SteelTooth",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "SteelTooth",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "SteelTooth",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "SteelTooth",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "SteelTooth",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Sunny",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Sunny",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Sunny",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Sunny",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Sunny",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Sunny",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Sunny",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Supreme Accordance",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Supreme Accordance",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Supreme Accordance",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Supreme Accordance",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Supreme Accordance",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Supreme Accordance",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Supreme Accordance",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Syncopation",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Syncopation",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Syncopation",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Syncopation",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Syncopation",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Syncopation",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Syncopation",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Tang",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Tang",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Tang",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Tang",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Tang",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Tang",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Tang",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Tenth Constellation",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Tenth Constellation",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Tenth Constellation",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Tenth Constellation",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Tenth Constellation",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Tenth Constellation",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Tenth Constellation",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "TESTING DUMMY",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "TESTING DUMMY",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "TESTING DUMMY",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "TESTING DUMMY",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "TESTING DUMMY",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "TESTING DUMMY",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "TESTING DUMMY",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "The Eternal Choir",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "The Eternal Choir",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "The Eternal Choir",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "The Eternal Choir",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "The Eternal Choir",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "The Eternal Choir",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "The Eternal Choir",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "The Forsworn",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "The Forsworn",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "The Forsworn",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "The Forsworn",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "The Forsworn",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "The Forsworn",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "The Forsworn",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Theodore",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Theodore",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Theodore",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Theodore",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Theodore",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Theodore",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Theodore",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Third Constellation",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Third Constellation",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Third Constellation",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Third Constellation",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Third Constellation",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Third Constellation",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Third Constellation",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Thirteen",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Thirteen",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Thirteen",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Thirteen",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Thirteen",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.gif",
+        "target":  "image-005.gif"
+    },
+    {
+        "character":  "Thirteen",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Thirteen",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.gif",
+        "target":  "image-007.gif"
+    },
+    {
+        "character":  "ToeTwister",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "ToeTwister",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "ToeTwister",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "ToeTwister",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "ToeTwister",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "ToeTwister",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "ToeTwister",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Tormentor",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Tormentor",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Tormentor",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Tormentor",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Tormentor",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Tormentor",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Tormentor",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Twelve Constellation",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Twelve Constellation",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Twelve Constellation",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Twelve Constellation",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Twelve Constellation",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Twelve Constellation",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Twelve Constellation",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Twin Bells",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Twin Bells",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Twin Bells",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Twin Bells",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Twin Bells",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Twin Bells",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Twin Bells",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Verdant Temperance",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Verdant Temperance",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Verdant Temperance",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Verdant Temperance",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Verdant Temperance",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Verdant Temperance",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Verdant Temperance",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    },
+    {
+        "character":  "Violinloid",
+        "variable":  "--hero-profile-background",
+        "source":  "01_hero-profile-background.png",
+        "target":  "image-001.png"
+    },
+    {
+        "character":  "Violinloid",
+        "variable":  "--hero-profile",
+        "source":  "01_hero-profile.png",
+        "target":  "image-002.png"
+    },
+    {
+        "character":  "Violinloid",
+        "variable":  "--infobox-image",
+        "source":  "05_playlist-profile-image.png",
+        "target":  "image-003.png"
+    },
+    {
+        "character":  "Violinloid",
+        "variable":  "--appearance-main",
+        "source":  "03_appearance-big-image.png",
+        "target":  "image-004.png"
+    },
+    {
+        "character":  "Violinloid",
+        "variable":  "--appearance-1",
+        "source":  "03_appearance-extra-01.png",
+        "target":  "image-005.png"
+    },
+    {
+        "character":  "Violinloid",
+        "variable":  "--appearance-2",
+        "source":  "03_appearance-extra-02.png",
+        "target":  "image-006.png"
+    },
+    {
+        "character":  "Violinloid",
+        "variable":  "--appearance-3",
+        "source":  "03_appearance-extra-03.png",
+        "target":  "image-007.png"
+    }
+]

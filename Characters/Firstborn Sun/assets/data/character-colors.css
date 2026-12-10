@@ -1,0 +1,20 @@
+:root {
+  --quote-text-color: #f1f1ee;
+  --text-color-primary: #2c2d30;
+  --text-color-secondary: #6d7075;
+  --background-main: #454545;
+  --background-primary: #e3e4e1;
+  --background-secondary: #d8d9d7;
+  --background-tertiary: #c8cac8;
+  --color-accent: #8d9095;
+  --color-palette-1: #dedede;
+  --color-palette-2: #c8c9ca;
+  --color-palette-3: #a5a8aa;
+  --color-palette-4: #55585c;
+  --color-palette-5: #1e2022;
+  --playlist-text-color-primary: #ffffff;
+  --playlist-text-color-secondary: #ffffff;
+  --playlist-head-text-color-primary: #ffffff;
+  --playlist-head-text-color-secondary: #ffffff;
+  --playlist-head-text-color-tertiary: #ffffff;
+}
