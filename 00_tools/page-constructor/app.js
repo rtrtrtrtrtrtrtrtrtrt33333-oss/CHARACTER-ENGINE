@@ -354,6 +354,7 @@ function renderSelectionGroup() {
         let top=fromTop ? bounds.top+dy : bounds.top;
         let width=fromLeft ? bounds.width-dx : bounds.width+dx;
         let height=fromTop ? bounds.height-dy : bounds.height+dy;
+        if(move.shiftKey) { const ratio=bounds.width/Math.max(1,bounds.height); if(Math.abs(dx/bounds.width)>=Math.abs(dy/bounds.height)) height=width/ratio; else width=height*ratio; }
         if(width<2) { left=fromLeft ? bounds.right-2 : left; width=2; }
         if(height<2) { top=fromTop ? bounds.bottom-2 : top; height=2; }
         const scaleX=width/bounds.width, scaleY=height/bounds.height;
@@ -395,7 +396,7 @@ function beginBlockDrag(event, block, el, allowAltDuplicate = true) {
   const startX=event.clientX, startY=event.clientY, scale=canvasScale();
   const origins=[...selectedIds].map(id=>{ const item=findBlock(id); return item ? {item,x:Number(item.style.x||0),y:Number(item.style.y||0)} : null; }).filter(Boolean);
   const primary=origins.find(origin=>origin.item.id===block.id) || origins[0]; const movingIds=new Set(origins.map(origin=>origin.item.id));
-  const move=point=>{ const snapped=snapPosition(primary.item,primary.x+(point.clientX-startX)/scale,primary.y+(point.clientY-startY)/scale,movingIds); const deltaX=snapped.x-primary.x, deltaY=snapped.y-primary.y; origins.forEach(({item,x,y})=>{ const width=logicalWidth(item),height=logicalHeight(item); item.style.x=String(Math.min(Math.max(0,page.offsetWidth-width),Math.max(0,Math.round(x+deltaX)))); item.style.y=String(Math.min(Math.max(0,page.scrollHeight-height),Math.max(0,Math.round(y+deltaY)))); const target=page.querySelector(`.design-block[data-id="${item.id}"]`); if(target) { target.style.left=`${item.style.x}px`; target.style.top=`${item.style.y}px`; } }); showSnapGuides(snapped.vertical,snapped.horizontal); };
+  const move=point=>{ let rawX=primary.x+(point.clientX-startX)/scale, rawY=primary.y+(point.clientY-startY)/scale; if(point.shiftKey) { const dx=rawX-primary.x, dy=rawY-primary.y; if(Math.abs(dx)>=Math.abs(dy)) rawY=primary.y; else rawX=primary.x; } const snapped=snapPosition(primary.item,rawX,rawY,movingIds); const deltaX=snapped.x-primary.x, deltaY=snapped.y-primary.y; origins.forEach(({item,x,y})=>{ const width=logicalWidth(item),height=logicalHeight(item); item.style.x=String(Math.min(Math.max(0,page.offsetWidth-width),Math.max(0,Math.round(x+deltaX)))); item.style.y=String(Math.min(Math.max(0,page.scrollHeight-height),Math.max(0,Math.round(y+deltaY)))); const target=page.querySelector(`.design-block[data-id="${item.id}"]`); if(target) { target.style.left=`${item.style.x}px`; target.style.top=`${item.style.y}px`; } }); showSnapGuides(snapped.vertical,snapped.horizontal); };
   const stop=()=>{ el.releasePointerCapture?.(event.pointerId); window.removeEventListener('pointermove',move); clearSnapGuides(); render(); };
   window.addEventListener('pointermove',move,{passive:true}); window.addEventListener('pointerup',stop,{once:true});
 }
@@ -434,6 +435,7 @@ function renderBlock(block, parent, nested = false) {
           const fromLeft=corner.includes('left'), fromTop=corner.includes('top');
           let width=Math.max(minWidth,Math.min(page.offsetWidth,fromLeft ? startWidth-dx : startWidth+dx));
           let height=Math.max(minHeight,fromTop ? startHeight-dy : startHeight+dy);
+          if(move.shiftKey) { const ratio=startWidth/Math.max(1,startHeight); if(Math.abs(dx/startWidth)>=Math.abs(dy/startHeight)) height=width/ratio; else width=height*ratio; }
           let left=Math.max(0,fromLeft ? startLeft+startWidth-width : startLeft);
           let top=Math.max(0,fromTop ? startTop+startHeight-height : startTop);
           const otherBlocks=blocks.filter(item=>item.id!==block.id);
