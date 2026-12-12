@@ -2,6 +2,14 @@ document.querySelectorAll('[data-text]').forEach(element => {
   const value = getComputedStyle(document.documentElement).getPropertyValue(element.dataset.text).trim();
   if (value) element.textContent = value.replace(/^['"]|['"]$/g, '');
 });
+document.querySelectorAll('.pc-audio').forEach(panel => {
+  const button = panel.querySelector('[data-audio-toggle]'), audio = panel.querySelector('audio');
+  if (!button || !audio) return;
+  button.addEventListener('click', () => { if (!audio.src) return; audio.paused ? audio.play() : audio.pause(); });
+  audio.addEventListener('play', () => { button.textContent = '❚❚'; });
+  ['pause', 'ended'].forEach(type => audio.addEventListener(type, () => { button.textContent = '▶'; }));
+});
+
 const fitLayout = () => {
   const canvas = document.querySelector('.pc-page');
   if (!canvas) return;

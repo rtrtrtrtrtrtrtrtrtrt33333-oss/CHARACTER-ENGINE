@@ -1,6 +1,14 @@
-__pycache__/
-*.py[cod]
+# Local development tools stay on this computer and are not published.
+/00_code/
+/00_tools/
+/Headers/
+/Templates/
+/assets/
+/catalogue.md
+/home.html
+/README.md
+/server.py
+/start.bat
 
-# Regenerated local undo snapshots; Git history is the shared backup.
-**/.character/backups/
-00_tools/asset-updater/backups/
+# Local snapshots created by the editors.
+/Characters/**/.character/backups/

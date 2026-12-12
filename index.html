@@ -1,12 +1,29 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="refresh" content="0; url=home.html">
-    <title>Character Engine</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Character Engine</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; background:#212224; color:#f5f3ee; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; background:#212224; }
+    main { width:min(960px, calc(100% - 40px)); margin:0 auto; padding:52px 0 72px; }
+    h1 { margin:0 0 36px; font-size:13px; letter-spacing:.16em; text-transform:uppercase; }
+    section + section { margin-top:30px; padding-top:30px; border-top:1px solid #4c4d50; }
+    h2 { margin:0 0 12px; color:#bdbbb5; font-size:11px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; }
+    .list { display:flex; flex-wrap:wrap; gap:8px; }
+    a { padding:9px 11px; border:1px solid #4c4d50; color:inherit; font-size:13px; line-height:1; text-decoration:none; }
+    a:hover, a:focus-visible { background:#343539; border-color:#f5f3ee; outline:none; }
+  </style>
 </head>
 <body>
-    <p><a href="home.html">Open Character Engine</a></p>
+  <main>
+    <h1>Character Engine</h1>
+    <section><h2>Lost Motion</h2><div class="list"><a href="Characters/Firstborn%20Sun/">Firstborn Sun</a><a href="Characters/TESTING%20DUMMY/">Testing Dummy</a><a href="Characters/Thirteen/">Thirteen</a></div></section>
+    <section><h2>Guts and Blackpowder</h2><div class="list"><a href="Characters/Bastien/">Bastien Luc</a><a href="Characters/Jean/">Jean Luc</a><a href="Characters/Pierre/">Pierre Fournier</a></div></section>
+    <section><h2>Warrior Cats</h2><div class="list"><a href="Characters/Mantis%20Dance/">Mantis Dance</a><a href="Characters/Monarch/">Monarch</a><a href="Characters/SnailBark/">Snail Bark</a></div></section>
+    <section><h2>Unsorted</h2><div class="list"><a href="Characters/HLEB33333/">HLEB33333</a></div></section>
+  </main>
 </body>
 </html>
