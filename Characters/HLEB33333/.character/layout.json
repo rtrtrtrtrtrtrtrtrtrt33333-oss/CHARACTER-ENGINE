@@ -791,11 +791,11 @@
         "content": "Now playing",
         "imageUrl": "",
         "audioUrl": "",
-        "youtubeUrl": "https://www.youtube.com/watch?v=7S3eJG-8v_E",
+        "youtubeUrl": "https://youtu.be/6IEPSn3szDA?si=7VxIA-uo3UjFUO9p",
         "headingLevel": "h1",
         "style": {
           "padding": "12",
-          "background": "#dedbd4",
+          "background": "#afbdda",
           "backgroundOpacity": "100",
           "opacity": "100",
           "color": "#242424",
@@ -803,17 +803,19 @@
           "borderWidth": "0",
           "radius": "0",
           "fontSize": "16",
-          "width": "13.586",
-          "minHeight": "246",
-          "height": "246",
-          "x": "371",
-          "y": "495",
-          "z": "27"
+          "width": "10.292",
+          "minHeight": "55",
+          "height": "55",
+          "x": "1329",
+          "y": "563",
+          "z": "13"
         },
-        "children": []
+        "children": [],
+        "trackArtist": "Frieren",
+        "trackTitle": "Frieren the slayer"
       }
     ],
-    "nextId": 78,
+    "nextId": 79,
     "pageStyle": {
       "bodyBackground": "#1f1f1f",
       "bodyImage": "https://images.unsplash.com/photo-1492502014314-f5522cae92a6?q=80&w=2080&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",

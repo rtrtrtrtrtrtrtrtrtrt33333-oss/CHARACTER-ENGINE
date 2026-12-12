@@ -10,6 +10,19 @@ document.querySelectorAll('.pc-audio').forEach(panel => {
   ['pause', 'ended'].forEach(type => audio.addEventListener(type, () => { button.textContent = '▶'; }));
 });
 
+const youtubePanels = [...document.querySelectorAll('.pc-youtube[data-youtube-video]')];
+if (youtubePanels.length) {
+  const setupYouTube = () => youtubePanels.forEach(panel => {
+    if (panel.dataset.youtubeReady || !window.YT || !YT.Player) return;
+    panel.dataset.youtubeReady = 'true';
+    const button = panel.querySelector('[data-youtube-toggle]');
+    const player = new YT.Player(panel.querySelector('.pc-youtube-host'), { videoId: panel.dataset.youtubeVideo, width: '1', height: '1', playerVars: { controls: 0, disablekb: 1, playsinline: 1, rel: 0, origin: window.location.origin }, events: { onReady: () => { player.setVolume(60); button.disabled = false; }, onStateChange: event => { button.textContent = event.data === YT.PlayerState.PLAYING ? '❚❚' : '▶'; } } });
+    button.addEventListener('click', () => { if (button.disabled) return; const state = player.getPlayerState(); state === YT.PlayerState.PLAYING ? player.pauseVideo() : player.playVideo(); });
+  });
+  if (window.YT && YT.Player) setupYouTube();
+  else { const oldReady = window.onYouTubeIframeAPIReady; window.onYouTubeIframeAPIReady = () => { if (oldReady) oldReady(); setupYouTube(); }; const script = document.createElement('script'); script.src = 'https://www.youtube.com/iframe_api'; document.head.append(script); }
+}
+
 const fitLayout = () => {
   const canvas = document.querySelector('.pc-page');
   if (!canvas) return;

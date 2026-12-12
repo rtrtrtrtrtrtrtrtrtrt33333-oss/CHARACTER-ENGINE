@@ -691,11 +691,11 @@
 
 .pc-77 {
   box-sizing: border-box;
-  width: 13.586%;
-  min-height: 246px;
-  height: 246px;
+  width: 10.292%;
+  min-height: 55px;
+  height: 55px;
   padding: 12px 12px;
-  background: #dedbd4;
+  background: #afbdda;
   opacity: 1;
   color: #242424;
   border-top: 0px solid #9b978f;
@@ -707,9 +707,18 @@
   text-align: left;
   font-size: 16px;
   position: absolute;
-  left: 371px;
-  top: 495px;
-  z-index: 27;
+  left: 1329px;
+  top: 563px;
+  z-index: 13;
   transform: rotate(0deg);
   transform-origin: center;
 }
+
+.pc-77 { display: inline-flex; align-items: center; gap: 10px; padding: 4px 12px 4px 4px; border: 1px solid currentColor; border-radius: 8px; background: #afbdda; }
+.pc-77 [data-youtube-toggle] { display: grid; place-items: center; width: 50px; height: 50px; padding: 0; flex: 0 0 50px; border: 1px solid currentColor; border-radius: 6px; background: transparent; color: currentColor; cursor: pointer; font: 17px/1 system-ui, sans-serif; }
+.pc-77 [data-youtube-toggle]:disabled { opacity: .45; cursor: wait; }
+.pc-77 .pc-youtube-meta { display: grid; gap: 3px; min-width: 0; line-height: 1.05; }
+.pc-77 .pc-youtube-meta a { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: inherit; text-decoration: none; }
+.pc-77 .pc-youtube-title { font: 600 12px/1.1 system-ui, sans-serif; }
+.pc-77 .pc-youtube-artist { font: 10px/1 system-ui, sans-serif; opacity: .68; }
+.pc-77 .pc-youtube-meta a:hover { text-decoration: underline; }

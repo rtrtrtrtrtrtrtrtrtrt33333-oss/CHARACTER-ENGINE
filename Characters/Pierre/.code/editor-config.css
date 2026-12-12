@@ -1,0 +1,47 @@
+/* Page Constructor technical configuration */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background: #1f1f1f;
+  color: #f2f0ec;
+  font: 16px/1.5 system-ui, sans-serif;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: -24px;
+  z-index: 0;
+  pointer-events: none;
+  background: url("https://i.pinimg.com/736x/8f/fa/91/8ffa918566c2e78c7a7b37daec610913.jpg") center / cover no-repeat;
+  filter: blur(3px);
+  transform: scale(1.03);
+}
+.pc-page {
+  position: relative;
+  z-index: 1;
+  width: 1920px;
+  min-height: 1080px;
+  margin: 0 auto;
+  padding: 0;
+  background: transparent;
+  color: #f2f0ec;
+  overflow: visible;
+}
+.pc-text { margin: 0; line-height: 1.65; white-space: pre-wrap; }
+.pc-heading { margin: 0; line-height: 1.05; }
+.pc-image { display: grid; place-items: center; overflow: hidden; }
+.pc-image img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.pc-audio { display: flex; align-items: center; gap: 10px; }
+.pc-audio button { padding: 6px 10px; border: 1px solid currentColor; background: transparent; color: inherit; cursor: pointer; font: inherit; }
+.pc-audio audio { display: none; }
+.pc-youtube { display: inline-flex; align-items: center; gap: 10px; padding: 4px 12px 4px 4px; border: 1px solid currentColor; border-radius: 8px; }
+.pc-youtube button { display: grid; place-items: center; width: 50px; height: 50px; padding: 0; border: 1px solid currentColor; border-radius: 6px; background: transparent; color: currentColor; cursor: pointer; font: 17px/1 system-ui, sans-serif; }
+.pc-youtube button:disabled { opacity: .45; cursor: wait; }
+.pc-youtube-meta { display: grid; gap: 3px; min-width: 0; line-height: 1.05; }
+.pc-youtube-meta a, .pc-youtube-meta small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: inherit; }
+.pc-youtube-meta a { text-decoration: none; }
+.pc-youtube-title { font: 600 12px/1.1 system-ui, sans-serif; }
+.pc-youtube-artist { font: 10px/1 system-ui, sans-serif; opacity: .68; }
+.pc-youtube-meta a:hover { text-decoration: underline; }
+.pc-youtube-host { position: absolute; width: 1px; height: 1px; overflow: hidden; opacity: 0; pointer-events: none; }
