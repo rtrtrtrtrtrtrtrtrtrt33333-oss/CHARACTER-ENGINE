@@ -7,5 +7,5 @@ icon: "assets/icon.png"
 portrait: "assets/portrait.png"
 header: "guts-and-blackpowder"
 page: "index.html"
-hidden: true
+hidden: false
 

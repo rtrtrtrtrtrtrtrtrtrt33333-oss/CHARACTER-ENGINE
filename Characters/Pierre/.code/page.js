@@ -1,6 +1,6 @@
 document.querySelectorAll('[data-text]').forEach(element => {
   const value = getComputedStyle(document.documentElement).getPropertyValue(element.dataset.text).trim();
-  if (value) element.textContent = value.replace(/^['"]|['"]$/g, '');
+  if (value) { element.textContent = value.replace(/^['"]|['"]$/g, '').replace(/\s*\|\s*/g, '\n'); element.style.whiteSpace = 'pre-wrap'; }
 });
 document.querySelectorAll('.pc-audio').forEach(panel => {
   const button = panel.querySelector('[data-audio-toggle]'), audio = panel.querySelector('audio');

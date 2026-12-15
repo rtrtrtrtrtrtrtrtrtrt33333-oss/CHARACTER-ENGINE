@@ -1,0 +1,23 @@
+:root {
+  --page-title: "Andreas - Character Profile";
+  --theme-symbol: "✦";
+  --description: "Andreas is a 25-year-old Norwegian surgeon who worked on ships before the Blight. He handles work alongside Madeleine. Andreas remains calm even in dangerous situations and rarely panics, a trait that is especially valuable when treating the wounded. ";
+  --description-2: "Andreas grew up in Norway in a large, close-knit family; he was the eldest of several children. He developed an early interest in medicine and underwent surgical training, subsequently spending some time working aboard ships. The sea and war eventually led him to work with both military and civilian casualties.";
+  --quote: "Мадлен, ударь его, пожалуйста. Не слишком сильно, у него швы.";
+  --quote-author: "Андреас";
+  --personality: "Андреас спокойный, терпеливый и практичный. Он хорошо понимает серьёзность происходящего, но редко позволяет страху мешать работе. Андреас не любит делать вид, что знает больше, чем на самом деле, и спокойно признаёт ошибки или неуверенность. Он хорошо относится к людям, но не склонен вмешиваться в чужие дела без необходимости. Его трудно вывести из себя, хотя это не означает, что он всегда согласен с окружающими.";
+  --trivia: "• Born in Norway |
+• The eldest child |
+• Worked as a ship’s surgeon |
+• Buried someone in the backyard with Madeleine... |
+• Prefers to have Madeleine to deal with an uncooperative patients |";
+  --info-role: "Medicine";
+  --info-origin: "Norway";
+  --track-1-name: "lorem ipsum";
+  --track-1-artist: "lorem ipsum";
+  --track-2-name: "lorem ipsum";
+  --track-2-artist: "lorem ipsum";
+  --character-universe: "Guts and Blackpowder";
+  --name: "Andreas";
+  --trivia: "yet empty";
+}
